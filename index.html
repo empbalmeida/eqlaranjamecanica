@@ -1,0 +1,144 @@
+<style>
+*{margin:0;padding:0;box-sizing:border-box;}
+.nb{background:rgba(255,255,255,.92);backdrop-filter:blur(20px);border-bottom:1px solid rgba(0,0,0,.08);padding:0 24px;height:48px;display:flex;align-items:center;gap:0;position:sticky;top:0;}
+.logo{display:flex;align-items:center;gap:8px;margin-right:auto;}
+.logo-ic{width:24px;height:24px;background:#ea6c00;border-radius:6px;display:flex;align-items:center;justify-content:center;}
+.logo-ic svg{width:13px;height:13px;fill:white;}
+.logo-nm{font-size:14px;font-weight:600;color:#1d1d1f;}
+.nl{display:flex;gap:2px;flex:1;justify-content:center;}
+.lk{padding:5px 10px;border-radius:7px;font-size:12px;color:#6e6e73;border:none;background:none;cursor:pointer;font-family:-apple-system,sans-serif;}
+.lk.a{color:#ea6c00;}
+.nr{display:flex;align-items:center;gap:8px;}
+.nbtn{padding:5px 14px;border-radius:20px;font-size:12px;font-weight:500;border:none;cursor:pointer;font-family:-apple-system,sans-serif;}
+.nbtn-p{background:#ea6c00;color:#fff;}
+.nbtn-g{background:#f5f5f7;color:#6e6e73;border:1px solid rgba(0,0,0,.1);}
+.wrap{background:#f5f5f7;min-height:480px;font-family:-apple-system,sans-serif;}
+.hero{text-align:center;padding:44px 24px 28px;max-width:680px;margin:0 auto;}
+.ey{font-size:11px;font-weight:500;color:#ea6c00;text-transform:uppercase;letter-spacing:2px;margin-bottom:10px;font-family:monospace;}
+.ht{font-size:38px;font-weight:700;color:#1d1d1f;letter-spacing:-.04em;line-height:1.05;margin-bottom:10px;}
+.hs{font-size:15px;color:#6e6e73;}
+.sec{max-width:1100px;margin:0 auto;padding:0 24px 28px;}
+.kgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-bottom:14px;}
+.kcard{background:#fff;border-radius:16px;padding:20px;border:1px solid rgba(0,0,0,.07);position:relative;overflow:hidden;}
+.kbar{position:absolute;top:0;left:0;right:0;height:3px;border-radius:16px 16px 0 0;}
+.klb{font-size:9px;color:#a1a1a6;text-transform:uppercase;letter-spacing:1.5px;margin-bottom:10px;font-family:monospace;}
+.kv{font-size:26px;font-weight:700;letter-spacing:-.03em;line-height:1;}
+.ks{font-size:11px;color:#a1a1a6;margin-top:6px;}
+.krow{display:flex;gap:14px;flex-wrap:wrap;align-items:flex-end;margin-top:8px;}
+.ksub{display:flex;flex-direction:column;gap:2px;}
+.kslb{font-size:8px;color:#a1a1a6;text-transform:uppercase;letter-spacing:1px;font-family:monospace;}
+.ksv{font-size:17px;font-weight:700;letter-spacing:-.02em;}
+.g2{display:grid;grid-template-columns:1fr 1fr;gap:12px;}
+.card{background:#fff;border-radius:16px;border:1px solid rgba(0,0,0,.07);overflow:hidden;}
+.chd{padding:14px 18px 10px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid rgba(0,0,0,.05);}
+.ct{font-size:13px;font-weight:600;color:#1d1d1f;}
+.cbody{padding:14px 18px;}
+.bar-r{display:flex;align-items:center;gap:8px;margin-bottom:8px;}
+.barlb{font-size:11px;color:#6e6e73;width:58px;text-align:right;}
+.bartr{flex:1;height:5px;background:#f5f5f7;border-radius:999px;overflow:hidden;}
+.barf{height:100%;border-radius:999px;}
+.barv{font-size:10px;color:#a1a1a6;font-family:monospace;width:60px;}
+.tbl{width:100%;border-collapse:collapse;font-size:11px;}
+.tbl th{text-align:left;padding:8px 14px;font-size:9px;font-weight:500;text-transform:uppercase;letter-spacing:1.5px;color:#a1a1a6;border-bottom:1px solid rgba(0,0,0,.05);background:#f5f5f7;font-family:monospace;}
+.tbl td{padding:8px 14px;color:#6e6e73;border-bottom:1px solid rgba(0,0,0,.04);}
+.tbl td:first-child{color:#1d1d1f;font-weight:500;}
+.tbl tr:last-child td{border-bottom:none;}
+.badge{display:inline-flex;align-items:center;gap:3px;padding:2px 7px;border-radius:999px;font-size:10px;font-weight:500;}
+.bp{background:rgba(40,205,65,.12);color:#1a7a2e;}
+.ba{background:rgba(0,122,255,.12);color:#0055b3;}
+.bpe{background:rgba(255,214,10,.15);color:#8a6800;}
+.rrow{display:flex;align-items:center;gap:8px;padding:10px 0;border-bottom:1px solid rgba(0,0,0,.05);}
+.rrow:last-child{border-bottom:none;}
+.rpos{font-size:18px;font-weight:800;width:22px;text-align:center;}
+.rname{flex:1;font-size:12px;font-weight:500;color:#1d1d1f;}
+.rbar{flex:2;height:5px;background:#f5f5f7;border-radius:999px;overflow:hidden;}
+.rbf{height:100%;border-radius:999px;background:linear-gradient(90deg,#ea6c00,#f97316);}
+.rval{font-size:11px;color:#ea6c00;font-family:monospace;}
+</style>
+
+<div class="wrap">
+  <div class="nb">
+    <div class="logo">
+      <div class="logo-ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/></svg></div>
+      <span class="logo-nm">Laranja Mecânica</span>
+    </div>
+    <div class="nl">
+      <button class="lk a">Dashboard</button>
+      <button class="lk">Resumo Mensal</button>
+      <button class="lk">Vendas Mensais</button>
+      <button class="lk">Adesionada</button>
+      <button class="lk">Linear</button>
+      <button class="lk">Comissões 🔒</button>
+      <button class="lk">Presença</button>
+      <button class="lk">Cadastros</button>
+    </div>
+    <div class="nr">
+      <button class="nbtn nbtn-g">🌙 Escuro</button>
+      <button class="nbtn nbtn-p">+ Nova Venda</button>
+    </div>
+  </div>
+
+  <div class="hero">
+    <div class="ey">Gestão de Vendas</div>
+    <div class="ht">Bem-vindo de volta.</div>
+    <div class="hs">Acompanhe suas vendas, comissões e presença da equipe em tempo real.</div>
+  </div>
+
+  <div class="sec">
+    <div class="kgrid">
+      <div class="kcard">
+        <div class="kbar" style="background:#ea6c00"></div>
+        <div class="klb">Clientes</div>
+        <div class="krow">
+          <div class="ksub"><div class="kslb">Total</div><div class="kv" style="color:#1d1d1f">28</div></div>
+          <div class="ksub"><div class="kslb">Ades.</div><div class="ksv" style="color:#ea6c00">8</div></div>
+          <div class="ksub"><div class="kslb">Linear</div><div class="ksv" style="color:#7c3aed">20</div></div>
+        </div>
+        <div class="ks">8 ades. ativas · 20 lineares ativas</div>
+      </div>
+      <div class="kcard">
+        <div class="kbar" style="background:#16a34a"></div>
+        <div class="klb">Volume (R$)</div>
+        <div class="krow">
+          <div class="ksub"><div class="kslb">Total</div><div class="kv" style="color:#16a34a">R$ 5,1M</div></div>
+          <div class="ksub"><div class="kslb">Anual</div><div class="ksv" style="color:#16a34a">R$ 5,1M</div></div>
+          <div class="ksub"><div class="kslb">Mês</div><div class="ksv" style="color:#2563eb">R$ 302K</div></div>
+        </div>
+        <div class="ks">Ades: R$ 1,7M · Linear: R$ 3,4M</div>
+      </div>
+      <div class="kcard">
+        <div class="kbar" style="background:#2563eb"></div>
+        <div class="klb">Comissão & Ticket</div>
+        <div class="krow">
+          <div class="ksub"><div class="kslb">Com. Total</div><div class="kv" style="color:#2563eb">R$ 25K</div></div>
+          <div class="ksub"><div class="kslb">Ticket Méd.</div><div class="ksv" style="color:#7c3aed">R$ 182K</div></div>
+        </div>
+        <div class="ks">Ades: R$ 11K · Lin: R$ 14K</div>
+      </div>
+    </div>
+
+    <div class="g2">
+      <div class="card">
+        <div class="chd"><span class="ct">🏆 Ranking de Vendedores</span></div>
+        <div class="cbody">
+          <div class="rrow"><div class="rpos" style="color:#ffd60a">1</div><div class="rname">Rafael</div><div class="rbar"><div class="rbf" style="width:100%"></div></div><div class="rval">R$ 2M</div></div>
+          <div class="rrow"><div class="rpos" style="color:#8e8e93">2</div><div class="rname">Beatriz</div><div class="rbar"><div class="rbf" style="width:72%"></div></div><div class="rval">R$ 1,5M</div></div>
+          <div class="rrow"><div class="rpos" style="color:#af52de">3</div><div class="rname">Isaac</div><div class="rbar"><div class="rbf" style="width:62%"></div></div><div class="rval">R$ 1,3M</div></div>
+          <div class="rrow"><div class="rpos" style="color:#a1a1a6">4</div><div class="rname">Julia</div><div class="rbar"><div class="rbf" style="width:12%"></div></div><div class="rval">R$ 250K</div></div>
+        </div>
+      </div>
+      <div class="card">
+        <div class="chd"><span class="ct">Últimas Vendas</span></div>
+        <table class="tbl">
+          <thead><tr><th>Vendedor</th><th>Cliente</th><th>Valor Líq.</th><th>Status</th></tr></thead>
+          <tbody>
+            <tr><td>Isaac</td><td>Claudian</td><td style="font-family:monospace;color:#16a34a">R$ 101.500</td><td><span class="badge ba">Aguard.</span></td></tr>
+            <tr><td>Isaac</td><td>Erica Daiara</td><td style="font-family:monospace;color:#16a34a">R$ 200.000</td><td><span class="badge bpe">Pendente</span></td></tr>
+            <tr><td>Rafael</td><td>Maiara</td><td style="font-family:monospace;color:#16a34a">R$ 240.000</td><td><span class="badge bp">Pago</span></td></tr>
+            <tr><td>Rafael</td><td>Aurelio</td><td style="font-family:monospace;color:#16a34a">R$ 100.000</td><td><span class="badge bp">Pago</span></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+</div>
